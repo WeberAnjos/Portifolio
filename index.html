@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portifólio Weber Anjos</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+        rel="stylesheet">
+    <script defer src="main.js"></script>
+    <link rel="shortcut icon" href="imagens_comum/logo_Portifolio 1.png" type="image/x-icon">
+</head>
+
+<body>
+    <div id="carregar">
+        <div id="circulo"></div>
+    </div>
+
+    <div id="portifolio">
+        <div class="paisagem1">
+            <header>
+                <a href="">Inicio</a>
+                <a href="#parte02">Habilidades</a>
+                <a href="#parte03">Projetos</a>
+                <a href="#parte01">Sobre mim</a>
+                <a href="#parte04">Contato</a>
+                <label for="menu" class="formatoMenu"><img
+                        src="https://img.icons8.com/?size=100&id=8113&format=png&color=FFFFFF" alt=""
+                        width="40%"></label>
+                <input type="checkbox" id="menu" onchange="menu()">
+
+                <label id="labelModo">
+                    <input type="checkbox" id="inputModo">
+                    <span id="spanModo"></span>
+                </label>
+            </header>
+
+            <div id="opcoes">
+                <div id="parteCima">
+                    <label for="menu" class="formatoMenu"><img
+                            src="https://img.icons8.com/?size=100&id=111057&format=png&color=FFFFFF" alt=""
+                            width="40%"></label>
+
+                    <label id="labelModo">
+                        <input type="checkbox" id="inputModo">
+                        <span id="spanModo"></span>
+                    </label>
+                </div>
+
+                <div id="parteBaixo">
+                    <a href="#parte01">Inicio</a>
+                    <a href="#parte02">Habilidades</a>
+                    <a href="#parte03">Projetos</a>
+                    <a href="#parte01">Sobre mim</a>
+                    <a href="#parte04">Contato</a>
+                </div>
+            </div>
+
+            <h2>Olá, seja bem-vindo(a) ao Portifólio do</h2>
+            <h1>Weber Anjos</h1>
+        </div>
+
+        <div class="aredondamento01"></div>
+        <div id="parte01">
+            <div class="titulo">
+                <h2>Sobre mim</h2>
+            </div>
+
+            <div id="sobre">
+                <div class="textoSobre">
+                    <p>
+                        Sou um profissional dedicado e em constante aprendizado na área de TI. Estou cursando o ensino
+                        médio tecnico no Colegio Cotemig. <br>
+                        Ao longo da minha trajetória, já tive contato com varias criações, desde sites, codigos, banco
+                        de dados, o que me proporcionou organização, raciocínio lógico, trabalho em equipe, resolução de
+                        problemas.
+                    </p>
+                </div>
+
+                <div class="imagemSobre">
+                    <div class="representa">
+                        <img src="imagens_comum/IMG-20250822-WA0016.jpg" alt="" width="100%" height="100%"
+                            style="border-radius: 50%; cursor: pointer;" onclick="modal()">
+                    </div>
+                </div>
+                <dialog id="modal">
+                    <img src="imagens_comum/IMG-20250822-WA0016.jpg" alt="" style="border-radius: 50%;">
+                    <h1 style="color: white; cursor: pointer;" id="fechar">X</h1>
+                </dialog>
+            </div>
+        </div>
+        <div class="aredondamento01"></div>
+
+        <div class="aredondamento02"></div>
+        <div id="parte02">
+            <div class="paisagem2">
+                <img src="paisagens/paisagem2.jpg" alt="" width="100%" height="100%">
+            </div>
+
+            <div class="titulo2">
+                <h2>Habilidades</h2>
+            </div>
+
+            <div id="skills">
+                <div class="habilidades" onclick="abrirmodal()">
+                    <h2>HTML/CSS</h2>
+                    <div class="flexivel">
+                        <img src="https://img.icons8.com/?size=100&id=Yfprg8CASXbD&format=png&color=000000" alt="">
+                        <img src="https://img.icons8.com/?size=100&id=9LzTKJEpw79X&format=png&color=000000" alt="">
+                    </div>
+                    <h3>Front-end</h3>
+                </div>
+                <div class="habilidades">
+                    <h2>JavaScript</h2>
+                    <img src="https://img.icons8.com/?size=100&id=52wKEsyyo49O&format=png&color=000000" alt="">
+                    <h3>Front-end</h3>
+                </div>
+                <div class="habilidades">
+                    <h2>C#</h2>
+                    <img src="https://img.icons8.com/?size=100&id=Fycm8TUhWmFU&format=png&color=000000" alt="">
+                    <h3>Back-end</h3>
+                </div>
+                <div class="habilidades">
+                    <h2>Banco de Dados</h2>
+                    <img src="https://img.icons8.com/?size=100&id=qGUfLiYi1bRN&format=png&color=000000" alt="">
+                    <h3>Banco de Dados</h3>
+                </div>
+                <div class="habilidades">
+                    <h2>Office 365</h2>
+                    <img src="https://img.icons8.com/?size=100&id=64074&format=png&color=000000" alt="">
+                    <h3>Pacote Office</h3>
+                </div>
+                <div class="habilidades">
+                    <h2>Java</h2>
+                    <img src="https://img.icons8.com/?size=100&id=13679&format=png&color=000000" alt="">
+                    <h3>Back-end</h3>
+                </div>
+                <div class="habilidades">
+                    <h2>Google WorkSpace</h2>
+                    <img src="https://img.icons8.com/?size=100&id=110580&format=png&color=000000" alt="">
+                    <h3>WorkSpace</h3>
+                </div>
+                <div class="habilidades">
+                    <h2>Figma</h2>
+                    <img src="https://img.icons8.com/?size=100&id=3nPo8aR8zRCY&format=png&color=000000" alt="">
+                    <h3>Figma</h3>
+                </div>
+                <div class="habilidades">
+                    <h2>Windows <br> Ubunto</h2>
+                    <div class="flexivel2">
+                        <img src="https://img.icons8.com/?size=100&id=108792&format=png&color=000000" alt="">
+                        <img src="https://img.icons8.com/?size=100&id=63208&format=png&color=000000" alt="">
+                    </div>
+                    <h3>Windows e Ubunto</h3>
+                </div>
+            </div>
+        </div>
+
+        <div class="aredondamento02"></div>
+        <div id="parte03">
+            <div class="paisagem2">
+                <img src="paisagens/paisagem3.png" alt="" width="100%" height="100%">
+            </div>
+
+            <div class="titulo2">
+                <h2>Projetos</h2>
+            </div>
+
+            <div class="tudoProjetos">
+                <div class="h2Sites">
+                    <h2>Sites já feitos</h2>
+                </div>
+
+                <div class="projetos">
+                    <div class="projeto">
+                        <img src="imagens_comum/image 1.png" alt="" width="100%">
+                        <h2>Site Hype Player</h2>
+                        <h3>Um site voltado para a venda de jogos</h3>
+                        <div class="verSite">
+                            <a href="https://weberanjos.github.io/CRIACAO-DE-SITE-E-commerce/">Ver site</a>
+                        </div>
+                    </div>
+                    <div class="projeto">
+                        <img src="imagens_comum/Low-code 1.png" alt="" width="100%">
+                        <h2>Site Tulen</h2>
+                        <h3>Site voltado para apresentação de fotos</h3>
+                        <div class="verSite">
+                            <a href="https://weberanjos.github.io/Reproducao-do-site-Tulen/">Ver site</a>
+                        </div>
+                    </div>
+                    <div class="projeto">
+                        <img src="imagens_comum/Low-code 2.png" alt="" width="100%">
+                        <h2>Site Bitmap</h2>
+                        <h3>Site voltado para apresentação de fotos</h3>
+                        <div class="verSite">
+                            <a href="https://weberanjos.github.io/reproducao-site-display-flex/">Ver site</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="h2Sites2">
+                    <h2>Codigos em C# e Java</h2>
+                </div>
+
+                <div class="projetos">
+                    <div class="projeto">
+                        <img src="imagens_comum/get-started-set-breakpoint 1.png" alt="" width="100%">
+                        <h2>Projetos C#</h2>
+                        <h3>Exercicios usando <br> vetores</h3>
+                        <div class="verSite">
+                            <a
+                                href="https://github.com/WeberAnjos/Alguns-codigos-em-C-Sharp/blob/main/Armazene%20num%20vetor%205%20numeros%2C%20mostre%20os%20numeros%20e%20a%20soma.cs">Ver
+                                site</a>
+                        </div>
+                    </div>
+                    <div class="projeto">
+                        <img src="imagens_comum/image 2.png" alt="" width="100%">
+                        <h2>Projeto C#</h2>
+                        <h3>Exercicios usando while, do-while</h3>
+                        <div class="verSite">
+                            <a
+                                href="https://github.com/WeberAnjos/While-e-Do-While-Logica-e-Programacao/blob/main/Program.cs">Ver
+                                site</a>
+                        </div>
+                    </div>
+                    <div class="projeto">
+                        <img src="imagens_comum/image 3.png" alt="" width="100%">
+                        <h2>Projeto em Java</h2>
+                        <h3>Calculadora feito no java</h3>
+                        <div class="verSite">
+                            <a href="https://github.com/WeberAnjos/Calculadora-em-Java/blob/main/Calculadora.java">Ver
+                                site</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="aredondamento02"></div>
+        <div id="parte04">
+            <div class="paisagem2">
+                <img src="paisagens/paisagem4.png" alt="" width="100%" height="100%">
+            </div>
+            <div class="titulo2">
+                <h2>Contato</h2>
+            </div>
+            <div class="tudoContato">
+                <div class="linha">
+                    <div class="contato">
+                        <img src="https://img.icons8.com/?size=100&id=85467&format=png&color=FFFFFF" alt="" width="17%">
+                        <h2>Email</h2>
+                        <h3>weberanjos90@gmail.com</h3>
+                    </div>
+                    <div class="contato">
+                        <img src="https://img.icons8.com/?size=100&id=14181&format=png&color=FFFFFF" alt="" width="17%">
+                        <h2>Telefone</h2>
+                        <h3>(31) 98441-6961</h3>
+                    </div>
+                </div>
+                <div class="linha">
+                    <div class="contato">
+                        <img src="https://img.icons8.com/?size=100&id=85044&format=png&color=FFFFFF" alt="" width="17%">
+                        <h2>Linkedin</h2>
+                        <h3>
+                            <a href="https://www.linkedin.com/in/weber-anjos-a559a7348/"
+                                style="color: white; text-decoration: none;">Clique Aqui</a>
+                        </h3>
+                    </div>
+                    <div class="contato">
+                        <img src="https://img.icons8.com/?size=100&id=zehXPLJSAbBB&format=png&color=FFFFFF" alt=""
+                            width="17%">
+                        <h2>GitHub</h2>
+                        <h3>
+                            <a href="https://github.com/WeberAnjos" style="color: white; text-decoration: none;">Clique
+                                Aqui</a>
+                        </h3>
+                    </div>
+                </div>
+            </div>
+
+            <div class="formularioDiv">
+                <div class="formu">
+                    <div class="form00">
+                        <h3>Nome: </h3>
+                        <input type="text">
+                    </div>
+
+                    <div class="form00">
+                        <h3>Email: </h3>
+                        <input type="text">
+                    </div>
+
+                    <div class="form00">
+                        <h3>Telefone: </h3>
+                        <input type="text" id="telefone" oninput="telefone()" maxlength="15">
+                    </div>
+
+                    <div class="form01">
+                        <h3>Mensagem: </h3>
+                        <input type="text">
+                    </div>
+
+                    <button id="botao">
+                        <img src="https://img.icons8.com/?size=100&id=12582&format=png&color=FFFFFF" alt="" width="10%">
+                        Enviar Mensagem
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div id="rodape">
+            <div class="rodapeInfo">
+                <h2>Linkedin</h2>
+                <h3><a href="https://www.linkedin.com/in/weber-anjos-a559a7348/" style="color: white; text-decoration: none;">Clique Aqui</a></h3>
+            </div>
+            <div class="rodapeInfo">
+                <h2>Telefone</h2>
+                <h3>(31) 98441-6961</h3>
+            </div>
+            <div class="rodapeInfo">
+                <h2>GitHub</h2>
+                <h3><a href="https://github.com/WeberAnjos" style="color: white; text-decoration: none;">Clique Aqui</a>
+                </h3>
+            </div>
+        </div>
+        <h2 class="direitos">© 2025 Weber Anjos de Souza Sodré. Todos os direitos reservados.</h2>
+    </div>
+</body>
+
+</html>
